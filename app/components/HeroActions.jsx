@@ -36,7 +36,7 @@ export default function HeroActions() {
     <div className="w-full flex flex-col items-center gap-4 lg:flex-row lg:items-center lg:justify-start">
       {/* Download CV */}
       <a
-        href="https://drive.google.com/file/d/1IkARiuPikJA0E6VVT3pbcJT3zQZ_ET-O/view?usp=drive_link"
+        href="https://drive.google.com/file/d/1lROL1h4RuRqv6g3lVpT7FCmZgRVw102c/view?usp=drive_link"
         target="_blank"
         rel="noopener noreferrer"
         className="group inline-flex items-center gap-3 rounded-full border border-violet-500/80 px-8 py-3 text-sm font-semibold tracking-[0.15em] uppercase text-violet-200 hover:border-violet-400 hover:bg-violet-500/10 hover:shadow-[0_0_25px_rgba(167,139,250,0.6)] transition"
