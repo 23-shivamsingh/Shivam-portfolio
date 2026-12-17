@@ -18,12 +18,12 @@ const testimonials = [
   //     "Shivam built a modern, well-crafted UI that met our expectations perfectly. His efficient communication and attention to detail ensured a smooth experience.",
   // },
 
-    {
+  {
     name: "Monish Bhatkaar",
-    role: "Director of AAD TECH O&M",
+    role: "Founder & Director of Voltsza India",
     image: "/testimonials/Monish.png",
     message:
-      "Shivam is dedicated, reliable, and consistently delivers quality work. His structured approach and attention to detail made collaboration smooth and effective.",
+      "Shivam independently developed and managed Voltsza’s website, brand identity, and digital presence. His creativity, technical expertise, and strong sense of ownership have been instrumental in establishing our brand online.",
   },
 ];
 
