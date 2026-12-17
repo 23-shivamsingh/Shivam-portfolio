@@ -21,7 +21,7 @@ const testimonials = [
   {
     name: "Monish Bhatkaar",
     role: "Founder & Director of Voltsza India",
-    image: "/testimonials/Monish.png",
+    image: "/testimonials/monish.jpeg",
     message:
       "Shivam independently developed and managed Voltsza’s website, brand identity, and digital presence. His creativity, technical expertise, and strong sense of ownership have been instrumental in establishing our brand online.",
   },
